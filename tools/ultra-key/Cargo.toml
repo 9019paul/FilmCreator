@@ -1,0 +1,17 @@
+[package]
+name = "filmcreator-ultra-key"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+filmcraft-render = { path = "../../artifacts/ultra-key-build/filmcraft-main/crates/render" }
+filmcraft-project = { path = "../../artifacts/ultra-key-build/filmcraft-main/crates/project" }
+filmcraft-color = { path = "../../artifacts/ultra-key-build/filmcraft-main/crates/color" }
+filmcraft-frame = { path = "../../artifacts/ultra-key-build/filmcraft-main/crates/frame" }
+filmcraft-time = { path = "../../artifacts/ultra-key-build/filmcraft-main/crates/time" }
+
+[profile.release]
+opt-level = 2
+codegen-units = 16
+strip = true

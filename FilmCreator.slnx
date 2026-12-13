@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FilmCreator.Core/FilmCreator.Core.csproj" />
+    <Project Path="src/FilmCreator.App/FilmCreator.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FilmCreator.Core.Tests/FilmCreator.Core.Tests.csproj" />
+    <Project Path="tests/FilmCreator.Integration/FilmCreator.Integration.csproj" />
+  </Folder>
+</Solution>

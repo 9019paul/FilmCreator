@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- UI가 없는 순수 모델/서비스 계층. Windows 외 환경에서도 테스트할 수 있도록 net10.0으로 둔다. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>FilmCreator.Core</RootNamespace>
+  </PropertyGroup>
+
+</Project>
